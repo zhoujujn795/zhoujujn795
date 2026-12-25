@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="248" viewBox="0 0 900 248" fill="none" role="img" aria-label="zhoujujn795 — Graduate Researcher &amp; AI Engineer">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="898" height="246" rx="14"/>
+    </clipPath>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="248" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F6F8FB"/>
+    </linearGradient>
+    <radialGradient id="glowTeal" cx="734" cy="96" r="175" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D9488" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowIndigo" cx="120" cy="40" r="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="specStroke" x1="596" y1="0" x2="868" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="45%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="specArea" x1="0" y1="172" x2="0" y2="218" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D9488" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="accentRule" x1="42" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D9488" stop-opacity="0.85"/>
+      <stop offset="60%" stop-color="#4F46E5" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dotGrid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r="0.85" fill="#94A3B8" fill-opacity="0.28"/>
+    </pattern>
+  </defs>
+
+  <style>
+    @keyframes statusPulse {
+      0%, 100% { opacity: 0.35; transform: scale(1); }
+      50% { opacity: 0.85; transform: scale(1.22); }
+    }
+    @keyframes coreBreathe {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 1; }
+    }
+    @keyframes floatA {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-2.4px); }
+    }
+    @keyframes floatB {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(2.2px); }
+    }
+    .pulse-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: statusPulse 4.2s ease-in-out infinite;
+    }
+    .core-breathe {
+      animation: coreBreathe 5.5s ease-in-out infinite;
+    }
+    .float-a {
+      animation: floatA 6.5s ease-in-out infinite;
+    }
+    .float-b {
+      animation: floatB 7.2s ease-in-out infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse-ring, .core-breathe, .float-a, .float-b { animation: none; }
+    }
+  </style>
+
+  <!-- Main Editorial Card -->
+  <g clip-path="url(#cardClip)">
+    <rect x="1" y="1" width="898" height="246" fill="url(#bgGrad)"/>
+    <!-- Right Scientific Graphic Pane subtle backing & dot grid -->
+    <rect x="564" y="1" width="335" height="246" fill="#F4F7FA" fill-opacity="0.55"/>
+    <rect x="564" y="1" width="335" height="246" fill="url(#dotGrid)"/>
+    <!-- Ambient Soft Radial Glows -->
+    <rect x="1" y="1" width="898" height="246" fill="url(#glowIndigo)"/>
+    <rect x="1" y="1" width="898" height="246" fill="url(#glowTeal)"/>
+
+    <!-- Editorial Architectural Hairlines -->
+    <line x1="564" y1="20" x2="564" y2="228" stroke="#E5EAF1" stroke-width="1"/>
+    <!-- Subtle Top-Right Registration Mark -->
+    <path d="M 870 20 H 878 V 28" stroke="#CBD5E1" stroke-width="1" fill="none"/>
+    <path d="M 22 228 V 220 M 22 228 H 30" stroke="#CBD5E1" stroke-width="1" fill="none"/>
+
+    <!-- LEFT TYPOGRAPHY ZONE -->
+    <!-- Eyebrow Status -->
+    <circle cx="47" cy="43" r="6.8" fill="#0D9488" fill-opacity="0.22" class="pulse-ring"/>
+    <circle cx="47" cy="43" r="3.1" fill="#0D9488"/>
+    <text x="61" y="47" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.7" fill="#0D9488">GRADUATE RESEARCHER  ·  AI ENGINEER</text>
+
+    <!-- Main Handle Display -->
+    <text x="42" y="106" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="29" font-weight="400" fill="#0D9488" opacity="0.65">//</text>
+    <text x="86" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-1.3" fill="#0F172A">zhoujujn795</text>
+
+    <!-- Refined Accent Rule -->
+    <rect x="42" y="121" width="218" height="1.5" rx="0.75" fill="url(#accentRule)"/>
+
+    <!-- Editorial Thesis Tagline -->
+    <text x="42" y="147" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#475569">Bridging atomistic simulation and intelligent software systems.</text>
+
+    <!-- Focus Micro-Pills -->
+    <g><rect x="42" y="166" width="146" height="26" rx="13" fill="#FFFFFF" stroke="#DCE4EE" stroke-width="1"/><circle cx="56" cy="179" r="2.7" fill="#0D9488"/><text x="65" y="183" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#475569">Molecular Dynamics</text></g><g><rect x="196" y="166" width="122" height="26" rx="13" fill="#FFFFFF" stroke="#DCE4EE" stroke-width="1"/><circle cx="210" cy="179" r="2.7" fill="#0D9488"/><text x="219" y="183" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#475569">ML Force Fields</text></g><g><rect x="326" y="166" width="110" height="26" rx="13" fill="#FFFFFF" stroke="#DCE4EE" stroke-width="1"/><circle cx="340" cy="179" r="2.7" fill="#0D9488"/><text x="349" y="183" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#475569">Spectroscopy</text></g><g><rect x="444" y="166" width="88" height="26" rx="13" fill="#FFFFFF" stroke="#DCE4EE" stroke-width="1"/><circle cx="458" cy="179" r="2.7" fill="#4F46E5"/><text x="467" y="183" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#475569">AI Agents</text></g>
+
+    <!-- Bottom Colophon Line -->
+    <text x="42" y="224" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1.3" fill="#64748B">01 // COMPUTATIONAL PHYSICAL CHEMISTRY  ·  AGENTIC SYSTEMS</text>
+
+    <!-- RIGHT GENERATIVE SCIENTIFIC ART ZONE -->
+    <text x="868" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" letter-spacing="1.3" fill="#64748B" opacity="0.82">SOLVATION GRAPH · SPEC</text>
+    <ellipse cx="734.0" cy="96.0" rx="88" ry="31" transform="rotate(-15 734.0 96.0)" fill="none" stroke="#0D9488" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="3 4"/>
+    <ellipse cx="734.0" cy="96.0" rx="68" ry="68" fill="none" stroke="#4F46E5" stroke-opacity="0.10" stroke-width="0.9" stroke-dasharray="2 5"/>
+    <polygon points="777.9,97.7 726.1,51.2 714.3,115.8" fill="#0D9488" fill-opacity="0.054"/>
+    <polygon points="777.9,97.7 714.3,115.8 742.8,145.7" fill="#0D9488" fill-opacity="0.070"/>
+    <polygon points="684.6,94.1 714.3,115.8 726.1,51.2" fill="#0D9488" fill-opacity="0.072"/>
+    <polygon points="777.9,97.7 758.3,71.5 726.1,51.2" fill="#0D9488" fill-opacity="0.087"/>
+    <polygon points="684.6,94.1 742.8,145.7 714.3,115.8" fill="#0D9488" fill-opacity="0.088"/>
+    <polygon points="777.9,97.7 742.8,145.7 758.3,71.5" fill="#0D9488" fill-opacity="0.103"/>
+    <polygon points="684.6,94.1 726.1,51.2 758.3,71.5" fill="#0D9488" fill-opacity="0.105"/>
+    <polygon points="684.6,94.1 758.3,71.5 742.8,145.7" fill="#0D9488" fill-opacity="0.121"/>
+    <line x1="777.9" y1="97.7" x2="742.8" y2="145.7" stroke="#0D9488" stroke-opacity="0.20" stroke-width="0.9" stroke-dasharray="2.5 2.5"/>
+    <line x1="777.9" y1="97.7" x2="726.1" y2="51.2" stroke="#0D9488" stroke-opacity="0.20" stroke-width="0.9" stroke-dasharray="2.5 2.5"/>
+    <line x1="777.9" y1="97.7" x2="714.3" y2="115.8" stroke="#0D9488" stroke-opacity="0.20" stroke-width="0.9" stroke-dasharray="2.5 2.5"/>
+    <line x1="684.6" y1="94.1" x2="714.3" y2="115.8" stroke="#0D9488" stroke-opacity="0.20" stroke-width="0.9" stroke-dasharray="2.5 2.5"/>
+    <line x1="726.1" y1="51.2" x2="714.3" y2="115.8" stroke="#0D9488" stroke-opacity="0.20" stroke-width="0.9" stroke-dasharray="2.5 2.5"/>
+    <line x1="714.3" y1="115.8" x2="742.8" y2="145.7" stroke="#0D9488" stroke-opacity="0.20" stroke-width="0.9" stroke-dasharray="2.5 2.5"/>
+    <line x1="734.0" y1="96.0" x2="777.9" y2="97.7" stroke="#0D9488" stroke-opacity="0.24" stroke-width="0.9"/>
+    <line x1="734.0" y1="96.0" x2="684.6" y2="94.1" stroke="#0D9488" stroke-opacity="0.42" stroke-width="0.9"/>
+    <line x1="734.0" y1="96.0" x2="742.8" y2="145.7" stroke="#0D9488" stroke-opacity="0.42" stroke-width="0.9"/>
+    <line x1="734.0" y1="96.0" x2="726.1" y2="51.2" stroke="#0D9488" stroke-opacity="0.24" stroke-width="0.9"/>
+    <line x1="734.0" y1="96.0" x2="758.3" y2="71.5" stroke="#0D9488" stroke-opacity="0.42" stroke-width="0.9"/>
+    <line x1="734.0" y1="96.0" x2="714.3" y2="115.8" stroke="#0D9488" stroke-opacity="0.24" stroke-width="0.9"/>
+    <line x1="777.9" y1="97.7" x2="758.3" y2="71.5" stroke="#0D9488" stroke-opacity="0.72" stroke-width="1.15"/>
+    <line x1="684.6" y1="94.1" x2="742.8" y2="145.7" stroke="#0D9488" stroke-opacity="0.72" stroke-width="1.15"/>
+    <line x1="684.6" y1="94.1" x2="726.1" y2="51.2" stroke="#0D9488" stroke-opacity="0.72" stroke-width="1.15"/>
+    <line x1="684.6" y1="94.1" x2="758.3" y2="71.5" stroke="#0D9488" stroke-opacity="0.72" stroke-width="1.15"/>
+    <line x1="742.8" y1="145.7" x2="758.3" y2="71.5" stroke="#0D9488" stroke-opacity="0.72" stroke-width="1.15"/>
+    <line x1="758.3" y1="71.5" x2="726.1" y2="51.2" stroke="#0D9488" stroke-opacity="0.72" stroke-width="1.15"/>
+    <line x1="684.6" y1="94.1" x2="644.0" y2="78.0" stroke="#4F46E5" stroke-opacity="0.38" stroke-width="1" stroke-dasharray="2 2"/>
+    <line x1="726.1" y1="51.2" x2="810.0" y2="62.0" stroke="#4F46E5" stroke-opacity="0.38" stroke-width="1" stroke-dasharray="2 2"/>
+    <line x1="777.9" y1="97.7" x2="822.0" y2="112.0" stroke="#4F46E5" stroke-opacity="0.38" stroke-width="1" stroke-dasharray="2 2"/>
+    <line x1="810.0" y1="62.0" x2="822.0" y2="112.0" stroke="#4F46E5" stroke-opacity="0.38" stroke-width="1" stroke-dasharray="2 2"/>
+    <g class="float-a"><circle cx="644.0" cy="78.0" r="6.8" fill="#4F46E5" fill-opacity="0.14"/><circle cx="644.0" cy="78.0" r="3.6" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.4"/></g>
+    <g class="float-b"><circle cx="810.0" cy="62.0" r="7.2" fill="#4F46E5" fill-opacity="0.14"/><circle cx="810.0" cy="62.0" r="4.0" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.4"/></g>
+    <g class="float-a"><circle cx="822.0" cy="112.0" r="6.5" fill="#4F46E5" fill-opacity="0.14"/><circle cx="822.0" cy="112.0" r="3.3" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.4"/></g>
+    <circle cx="734.0" cy="96.0" r="18" fill="#0D9488" fill-opacity="0.12" class="core-breathe"/>
+    <circle cx="734.0" cy="96.0" r="10.5" fill="#0D9488" fill-opacity="0.20"/>
+    <circle cx="734.0" cy="96.0" r="5.6" fill="#0D9488"/>
+    <circle cx="732.4" cy="94.4" r="1.7" fill="#FFFFFF" fill-opacity="0.72"/>
+    <circle cx="714.3" cy="115.8" r="3.38" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.45" opacity="0.55"/>
+    <circle cx="777.9" cy="97.7" r="3.70" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.45" opacity="0.55"/>
+    <circle cx="726.1" cy="51.2" r="3.75" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.45" opacity="0.55"/>
+    <circle cx="742.8" cy="145.7" r="4.45" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.45" opacity="0.98"/>
+    <circle cx="742.8" cy="145.7" r="1.87" fill="#0D9488" opacity="0.85"/>
+    <circle cx="684.6" cy="94.1" r="4.50" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.45" opacity="0.98"/>
+    <circle cx="684.6" cy="94.1" r="1.89" fill="#0D9488" opacity="0.85"/>
+    <circle cx="758.3" cy="71.5" r="4.82" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.45" opacity="0.98"/>
+    <circle cx="758.3" cy="71.5" r="2.03" fill="#0D9488" opacity="0.85"/>
+    
+    <!-- Vibrational Spectrum (Raman / VDOS) -->
+    <path d="M 596.0,218.0 L 597.9,217.6 L 599.9,217.4 L 601.8,217.3 L 603.8,217.2 L 605.7,217.0 L 607.7,216.8 L 609.6,216.7 L 611.5,216.4 L 613.5,216.2 L 615.4,215.8 L 617.4,215.4 L 619.3,214.9 L 621.3,214.3 L 623.2,213.5 L 625.1,212.5 L 627.1,211.3 L 629.0,209.9 L 631.0,208.6 L 632.9,207.7 L 634.9,207.4 L 636.8,207.8 L 638.7,208.7 L 640.7,209.8 L 642.6,210.9 L 644.6,211.8 L 646.5,212.5 L 648.5,213.0 L 650.4,213.4 L 652.3,213.7 L 654.3,213.9 L 656.2,214.0 L 658.2,214.1 L 660.1,214.0 L 662.1,213.9 L 664.0,213.8 L 665.9,213.6 L 667.9,213.3 L 669.8,212.9 L 671.8,212.5 L 673.7,211.9 L 675.7,211.2 L 677.6,210.4 L 679.5,209.3 L 681.5,208.0 L 683.4,206.4 L 685.4,204.5 L 687.3,202.2 L 689.3,199.6 L 691.2,196.8 L 693.1,194.3 L 695.1,192.6 L 697.0,192.0 L 699.0,192.8 L 700.9,194.7 L 702.9,197.2 L 704.8,199.7 L 706.7,202.1 L 708.7,204.1 L 710.6,205.8 L 712.6,207.2 L 714.5,208.3 L 716.5,209.2 L 718.4,209.8 L 720.3,210.4 L 722.3,210.8 L 724.2,211.0 L 726.2,211.2 L 728.1,211.3 L 730.1,211.4 L 732.0,211.3 L 733.9,211.2 L 735.9,211.1 L 737.8,210.8 L 739.8,210.5 L 741.7,210.1 L 743.7,209.6 L 745.6,209.1 L 747.5,208.4 L 749.5,207.6 L 751.4,206.7 L 753.4,205.6 L 755.3,204.3 L 757.3,202.8 L 759.2,201.1 L 761.1,199.0 L 763.1,196.7 L 765.0,194.0 L 767.0,191.1 L 768.9,188.0 L 770.9,184.8 L 772.8,181.9 L 774.7,179.5 L 776.7,178.1 L 778.6,177.9 L 780.6,178.9 L 782.5,180.9 L 784.5,183.7 L 786.4,186.8 L 788.3,190.0 L 790.3,193.0 L 792.2,195.7 L 794.2,198.0 L 796.1,199.9 L 798.1,201.4 L 800.0,202.6 L 801.9,203.3 L 803.9,203.7 L 805.8,203.6 L 807.8,203.0 L 809.7,201.9 L 811.7,200.5 L 813.6,199.0 L 815.5,198.3 L 817.5,199.1 L 819.4,201.2 L 821.4,203.9 L 823.3,206.4 L 825.3,208.5 L 827.2,210.2 L 829.1,211.4 L 831.1,212.4 L 833.0,213.2 L 835.0,213.9 L 836.9,214.4 L 838.9,214.8 L 840.8,215.2 L 842.7,215.5 L 844.7,215.7 L 846.6,216.0 L 848.6,216.2 L 850.5,216.4 L 852.5,216.5 L 854.4,216.7 L 856.3,216.8 L 858.3,217.0 L 860.2,217.1 L 862.2,217.2 L 864.1,217.4 L 866.1,217.5 L 868.0,218.0 L 868.0,218.0 L 596.0,218.0 Z" fill="url(#specArea)"/>
+    <path d="M 596.0,218.0 L 597.9,217.6 L 599.9,217.4 L 601.8,217.3 L 603.8,217.2 L 605.7,217.0 L 607.7,216.8 L 609.6,216.7 L 611.5,216.4 L 613.5,216.2 L 615.4,215.8 L 617.4,215.4 L 619.3,214.9 L 621.3,214.3 L 623.2,213.5 L 625.1,212.5 L 627.1,211.3 L 629.0,209.9 L 631.0,208.6 L 632.9,207.7 L 634.9,207.4 L 636.8,207.8 L 638.7,208.7 L 640.7,209.8 L 642.6,210.9 L 644.6,211.8 L 646.5,212.5 L 648.5,213.0 L 650.4,213.4 L 652.3,213.7 L 654.3,213.9 L 656.2,214.0 L 658.2,214.1 L 660.1,214.0 L 662.1,213.9 L 664.0,213.8 L 665.9,213.6 L 667.9,213.3 L 669.8,212.9 L 671.8,212.5 L 673.7,211.9 L 675.7,211.2 L 677.6,210.4 L 679.5,209.3 L 681.5,208.0 L 683.4,206.4 L 685.4,204.5 L 687.3,202.2 L 689.3,199.6 L 691.2,196.8 L 693.1,194.3 L 695.1,192.6 L 697.0,192.0 L 699.0,192.8 L 700.9,194.7 L 702.9,197.2 L 704.8,199.7 L 706.7,202.1 L 708.7,204.1 L 710.6,205.8 L 712.6,207.2 L 714.5,208.3 L 716.5,209.2 L 718.4,209.8 L 720.3,210.4 L 722.3,210.8 L 724.2,211.0 L 726.2,211.2 L 728.1,211.3 L 730.1,211.4 L 732.0,211.3 L 733.9,211.2 L 735.9,211.1 L 737.8,210.8 L 739.8,210.5 L 741.7,210.1 L 743.7,209.6 L 745.6,209.1 L 747.5,208.4 L 749.5,207.6 L 751.4,206.7 L 753.4,205.6 L 755.3,204.3 L 757.3,202.8 L 759.2,201.1 L 761.1,199.0 L 763.1,196.7 L 765.0,194.0 L 767.0,191.1 L 768.9,188.0 L 770.9,184.8 L 772.8,181.9 L 774.7,179.5 L 776.7,178.1 L 778.6,177.9 L 780.6,178.9 L 782.5,180.9 L 784.5,183.7 L 786.4,186.8 L 788.3,190.0 L 790.3,193.0 L 792.2,195.7 L 794.2,198.0 L 796.1,199.9 L 798.1,201.4 L 800.0,202.6 L 801.9,203.3 L 803.9,203.7 L 805.8,203.6 L 807.8,203.0 L 809.7,201.9 L 811.7,200.5 L 813.6,199.0 L 815.5,198.3 L 817.5,199.1 L 819.4,201.2 L 821.4,203.9 L 823.3,206.4 L 825.3,208.5 L 827.2,210.2 L 829.1,211.4 L 831.1,212.4 L 833.0,213.2 L 835.0,213.9 L 836.9,214.4 L 838.9,214.8 L 840.8,215.2 L 842.7,215.5 L 844.7,215.7 L 846.6,216.0 L 848.6,216.2 L 850.5,216.4 L 852.5,216.5 L 854.4,216.7 L 856.3,216.8 L 858.3,217.0 L 860.2,217.1 L 862.2,217.2 L 864.1,217.4 L 866.1,217.5 L 868.0,218.0" fill="none" stroke="url(#specStroke)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="596.0" y1="218.0" x2="868.0" y2="218.0" stroke="#64748B" stroke-opacity="0.42" stroke-width="1"/>
+    <line x1="596.0" y1="218.0" x2="596.0" y2="221.5" stroke="#64748B" stroke-opacity="0.45" stroke-width="0.9"/><line x1="664.0" y1="218.0" x2="664.0" y2="221.5" stroke="#64748B" stroke-opacity="0.45" stroke-width="0.9"/><line x1="732.0" y1="218.0" x2="732.0" y2="221.5" stroke="#64748B" stroke-opacity="0.45" stroke-width="0.9"/><line x1="800.0" y1="218.0" x2="800.0" y2="221.5" stroke="#64748B" stroke-opacity="0.45" stroke-width="0.9"/><line x1="868.0" y1="218.0" x2="868.0" y2="221.5" stroke="#64748B" stroke-opacity="0.45" stroke-width="0.9"/>
+    <line x1="778.6" y1="181.9" x2="778.6" y2="218.0" stroke="#0D9488" stroke-opacity="0.35" stroke-width="0.9" stroke-dasharray="2 2"/>
+    <circle cx="778.6" cy="177.9" r="2.8" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.4"/>
+    <text x="596.0" y="232.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" letter-spacing="0.8" fill="#64748B" opacity="0.78">VDOS / RAMAN</text>
+    <text x="868.0" y="232.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" letter-spacing="0.5" fill="#64748B" opacity="0.78">ν / cm⁻¹</text>
+    
+  </g>
+
+  <!-- Crisp Outer Hairline Frame -->
+  <rect x="1" y="1" width="898" height="246" rx="14" stroke="#DCE3EC" stroke-width="1"/>
+</svg>
